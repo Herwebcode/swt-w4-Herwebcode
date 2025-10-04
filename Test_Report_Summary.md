@@ -4,7 +4,6 @@
 **Date:** YYYY-MM-DD  
 **Group Members:** @Member1, @Member2, @Member3
 
----
 
 ## 1. Expected Behaviors
 
@@ -18,30 +17,30 @@
 
 ### Black-Box Testing Techniques
 
-| Technique                | Scope                        | Example/Test Case Description                 |
-|--------------------------|------------------------------|----------------------------------------------|
+| Technique                | Scope                        | Example/Test Case Description                |
+| ------------------------ | ---------------------------- | -------------------------------------------- |
 | Equivalence Partitioning | Brand, Price, Storage inputs | Test valid/invalid brands, price ranges      |
 | Boundary Value Analysis  | Price, Storage               | Test 64GB, 1024GB, min/max price boundaries  |
 | Decision Table Testing   | Filter combinations          | Test combinations of brand + price + storage |
 
 ### White-Box Testing Techniques
 
-| Coverage Type   | Target Function(s)     | Tool/Method | Coverage (%) |
-|-----------------|-----------------------|-------------|--------------|
-| Statement       | applyFilters()        | Manual      | 100%         |
-| Decision        | renderProducts()      | Manual      | 85%          |
+| Coverage Type | Target Function(s) | Tool/Method | Coverage (%) |
+| ------------- | ------------------ | ----------- | ------------ |
+| Statement     | applyFilters()     | Manual      | 100%         |
+| Decision      | renderProducts()   | Manual      | 85%          |
 
 ---
 
 ## 3. Group Member Contributions
 
-| Member    | Black-Box Techniques Applied          | White-Box Techniques Applied         | Other Contributions                |
-|-----------|--------------------------------------|-------------------------------------|------------------------------------|
-| @Member1  | Equivalence Partitioning: tested all brand and price ranges | Statement coverage: tested all lines in applyFilters() | Wrote bug report #12               |
-| @Member2  | Boundary Value Analysis: tested min/max storage and price | Decision coverage: tested if/else in renderProducts() | Documented test cases, summary     |
-| @Member3  | Decision Table: created filter combination matrix | Reviewed code paths and edge cases | Wrote bug report #14, reflections  |
+| Member   | Black-Box Techniques Applied                                | White-Box Techniques Applied                           | Other Contributions               |
+| -------- | ----------------------------------------------------------- | ------------------------------------------------------ | --------------------------------- |
+| @Member1 | Equivalence Partitioning: tested all brand and price ranges | Statement coverage: tested all lines in applyFilters() | Wrote bug report #12              |
+| @Member2 | Boundary Value Analysis: tested min/max storage and price   | Decision coverage: tested if/else in renderProducts()  | Documented test cases, summary    |
+| @Member3 | Decision Table: created filter combination matrix           | Reviewed code paths and edge cases                     | Wrote bug report #14, reflections |
 
-*Each member should briefly describe their specific efforts and the techniques they applied.*
+_Each member should briefly describe their specific efforts and the techniques they applied._
 
 ---
 
@@ -57,6 +56,7 @@
 **Title**: Price filter does not display expected products
 
 **Steps to Reproduce**:
+
 1. Select price range "1000-1500"
 2. Click "Apply Filters"
 
@@ -71,6 +71,7 @@
 **Title**: Storage filter requires exact match
 
 **Steps to Reproduce**:
+
 1. Select storage "256GB"
 2. Click "Apply Filters"
 
@@ -82,15 +83,18 @@
 
 ## 5. Reflection
 
-**Challenges Faced:**  
+**Challenges Faced:**
+
 - Ensuring all edge cases (e.g., minimum/maximum price) were tested.
 - Interpreting ambiguous filter behaviors (e.g., overlapping ranges).
 
-**Collaboration Benefits:**  
+**Collaboration Benefits:**
+
 - Group discussions helped uncover bugs that were missed individually.
 - Sharing test cases improved overall coverage and efficiency.
 
-**Most Effective Techniques:**  
+**Most Effective Techniques:**
+
 - Boundary value analysis quickly revealed issues at price/storage limits.
 - Decision table testing was useful for complex filter combinations.
 
@@ -98,10 +102,10 @@
 
 ## 6. Coverage Gaps (Optional Visualization)
 
-
 ## 5. Coverage Gaps (Optional Visualization)
+
 ![mermaidjs](https://github.com/user-attachments/assets/3f0e2915-2256-42be-b3ba-40b0ce0413cc)
 
 ---
 
-*End of Report*
+_End of Report_
